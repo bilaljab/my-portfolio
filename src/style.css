@@ -113,6 +113,7 @@ input[type="range"]::-moz-range-thumb { width: 22px; height: 22px; border-radius
 .hng, .plain, #contact { padding: clamp(2.75rem, 5vw, 4rem) var(--pad); }
 .hng { display: grid; gap: 1.5rem; }
 .hng .line { margin-top: 0.9rem; }
+.hng .links { margin-top: 0.9rem; }
 .hng h2, .band h3, .plain h2, #contact h2 { font-size: clamp(2.2rem, 4.4vw, 3.9rem); }
 
 /* ── Projects ── */

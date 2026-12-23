@@ -5,6 +5,7 @@ import "./style.css";
 
 const GH = "https://github.com/bilaljab";
 const LINKEDIN = "https://www.linkedin.com/in/bilal-jabasini";
+const HNG_REPORT = "https://app.powerbi.com/view?r=eyJrIjoiMTBhNGI5NWMtNDViMy00NTliLWIwY2MtN2Q3NzIzNzZkNzdmIiwidCI6IjFjY2E2YTVhLWRiYmItNDI0OS04OGYyLTNkNWRjMTNiMDVlZiIsImMiOjl9";
 const EMAIL = "bilal.jabasini@gmail.com";
 
 const SHOTS = {
@@ -138,6 +139,7 @@ export default function App() {
           <div>
             <h2>At HNG I analyzed 15.8&nbsp;million tweets in PostgreSQL and Power BI</h2>
             <p className="line">The share of aggressive tweets about climate change fell from 35% in 2008 to 24% in 2019.</p>
+            <p className="links"><Ext href={HNG_REPORT}>Open the Power BI report</Ext></p>
           </div>
           {picture(SHOTS.hng)}
         </section>
