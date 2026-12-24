@@ -14,7 +14,7 @@ export function createEngine(canvas) {
     const w = canvas.offsetWidth, h = canvas.offsetHeight;
     if (canvas.width !== Math.round(w * dpr)) canvas.width = Math.round(w * dpr);
     if (canvas.height !== Math.round(h * dpr)) canvas.height = Math.round(h * dpr);
-    ctx.setTransform(dpr, 0, 0, dpr, BLEED, BLEED);
+    ctx.setTransform(dpr, 0, 0, dpr, BLEED * dpr, BLEED * dpr);
     unit = (w - BLEED * 2) / W;
   }
 
